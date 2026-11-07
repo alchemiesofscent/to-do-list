@@ -6,25 +6,24 @@ The working queue. Full catalogue: Publication plan 2026–2028
 ## Now
 Live board: https://claude.ai/artifact/2Df11XMpphkPZkvJRGtfHY
 
-**Michael of Ephesus volume: submit to Brill by Thu 29 Oct 2026** (Sean, 27 Oct:
-top priority). Own chapter and half of the introduction done. Left: finish the
-biographical section; check all chapters; check Brill style after the De Gruyter
-acquisition; manuscript to Michele and Julia (28 Oct); anonymised version;
-submit to Giorgia Rota (29 Oct).
+**Michael of Ephesus volume: finished and with Michele and Julia for sign-off
+(7 Nov).** Biography, chapter check and Brill style check done. Left: anonymised
+version (names and self-citations; file properties already cleared), then submit
+both files to Giorgia Rota. Assumed submission ~14 Nov.
 
 PPAW (#2), state 7 Nov: Miguel dropped (no reply). Volume re-ordered; draft
 sent to Laurence and Heike. Elron Zabatini recruited for a chapter on Hebrew
 perfume production, agreed by Laurence and Heike; abstract due ~14 Nov, chapter
 end Feb 2027. Laurence submits 'imminently', no firm date: assume end Nov.
 
-**Next action for Sean:** finish reviewing the biographical section on Michael, 60 min.
+**Next action for Sean:** prepare the anonymised version of the Michael volume, 45 min.
 
 ## Queue
 Order follows deadlines and promises. One item at a time.
 
 | # | Item | Venue | Deadline | Status | Blocked on |
 |---|---|---|---|---|---|
-| 1 | Michael of Ephesus edited volume (with Trompeter): own chapter on sexual difference + editing; send to Michele, then submit | Brill, Philosophia Antiqua | Thu 29 Oct 2026 (eight years overdue) | Own chapter and half of introduction done (21 Oct); biographical section to review | Review of biographical section (was due 24–25 Oct) |
+| 1 | Michael of Ephesus edited volume (with Trompeter): own chapter on sexual difference + editing; send to Michele, then submit | Brill, Philosophia Antiqua | ~14 Nov 2026 (eight years overdue) | Finished; with co-editors for sign-off (7 Nov) | Michele and Julia's reply; anonymised version |
 | 2 | PPAW proposal: Sean's part to Laurence | Palgrave Macmillan (with Totelin, Wilde) | end Nov 2026 (assumed; Laurence submits) | Re-ordered draft with Laurence and Heike; Elron added | Elron's abstract (~14 Nov) |
 | 3 | Chapter on Aetius of Amida | Handbook (title?) | "Due imminently" | To finish | Agree its line with the Aetius volume and paper 13 |
 | 4 | Paper 1 (PGM VII 170–172, κρόκος = saffron) | Short piece (see plan) | — | v2 ready | Submit |
@@ -56,3 +55,4 @@ New work lands here, not in the queue, until Sean moves it up.
 | 1.4 | 2026-10-27 19:15 CET | Tell Timai evaluated; parking-lot line points to the dossier and recommended venue | Sean asked for an evaluation and plan; stays in the parking lot behind Michael and PPAW |
 | 1.4 | 2026-11-07 21:20 CET | PPAW: Miguel dropped, volume re-ordered, Elron Zabatini added (abstract ~14 Nov, chapter end Feb); submission date tbc | Sean's update |
 | 1.5 | 2026-11-07 21:25 CET | PPAW submission assumed end Nov | Laurence: imminently, no date |
+| 1.6 | 2026-11-07 21:30 CET | Michael volume finished and with co-editors; anonymised version and submission left | Sean's update |
