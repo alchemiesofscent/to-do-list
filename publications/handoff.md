@@ -17,7 +17,7 @@ deadline to find in the editors' latest email. Folder: G:\My Drive\Alchemies
 of Scent\03. Research\02. Working Papers\Aetius of Amida Chapter.
 
 **BMCR review of Lefebvre (ed.), The Science of Life in Aristotle and the Early
-Peripatos (Brill 2024): overdue since Sept 2026.** Apology with new date sent 7 Nov
+Peripatos (Brill 2024): overdue since Sept 2025.** Apology with new date sent 7 Nov
 (date to record).
 
 Michael volume: finished, with Michele and Julia for sign-off (7 Nov); anonymised
@@ -40,7 +40,7 @@ Order follows deadlines and promises. One item at a time.
 | 5 | Paper 3: Greco-Egyptian perfumery and alchemy | Ambix | — | Not finished | One-sentence claim distinct from paper 2; title |
 | 6 | Paper 5: methods paper | SHPS | — | Working doc | Write formal section |
 | 7 | Paper 14: "Smoke Through Oil" (kapniston) | See plan | — | Full draft ~13,500 words | Cut §10; resolve §12 objections; venue requirements |
-| 8 | Review (see plan) | BMCR? | Deadline? | To write | Deadline |
+| 8 | Review (see plan) | BMCR? | Sept 2025 (overdue; new date promised 7 Nov) | To write | — |
 
 Ruling (Sean, 27 Oct): Michael first, then PPAW, then Aetius.
 
