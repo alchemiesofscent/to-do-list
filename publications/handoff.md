@@ -10,7 +10,8 @@ Live board: https://claude.ai/artifact/2Df11XMpphkPZkvJRGtfHY
 volume (with co-editors), 4 PPAW (waiting on Elron and Laurence).
 
 **Aetius chapter = ch. 36 "Aetius of Amida", Brill's Companion to Byzantine
-Medicine (eds Grimm-Stadelmann, Valentino).** 8,000 words incl. references;
+Medicine (eds Grimm-Stadelmann, Valentino).** Own claude.ai project from 7 Nov;
+handoff and sources dossier in the chapter folder on Drive. 8,000 words incl. references;
 Brill Companions style sheet; four-part plan fixed by the June 2022 abstract.
 First drafts were due early 2023; style sheet received Feb 2025; current
 deadline to find in the editors' latest email. Folder: G:\My Drive\Alchemies
@@ -25,8 +26,8 @@ version and submission to Giorgia Rota still to do. PPAW: Miguel dropped, volume
 re-ordered, Elron Zabatini added (abstract ~14 Nov, chapter end Feb 2027);
 Laurence submits, assume end Nov.
 
-**Next action for Sean:** find the Aetius editors' latest email and note the
-current deadline, 10 min.
+**Next action for Sean:** read Photius cod. 221 in Henry (Budé III, 140–152) and
+note what it supports, 30 min (Aetius project).
 
 ## Queue
 Order follows deadlines and promises. One item at a time.
@@ -68,3 +69,4 @@ New work lands here, not in the queue, until Sean moves it up.
 | 1.6 | 2026-11-07 21:30 CET | Michael volume finished and with co-editors; anonymised version and submission left | Sean's update |
 | 2.0 | 2026-11-07 21:40 CET | Queue re-ordered: Aetius chapter, BMCR review, Michael, PPAW; Now rewritten | Sean's ruling, both overdue |
 | 2.1 | 2026-11-07 21:50 CET | Aetius chapter identified (Brill Companion, ch. 36, 8,000 words, four-part abstract); BMCR apology sent | Sean pointed to the chapter folder |
+| 2.2 | 2026-11-07 22:35 CET | Aetius chapter moved to its own project; AETIUS_HANDOFF.md and sources dossier v01 in the Drive folder; full workflows for Aetius and BMCR on the board | Sean's request |
