@@ -6,17 +6,24 @@ The working queue. Full catalogue: Publication plan 2026–2028
 ## Now
 Live board: https://claude.ai/artifact/2Df11XMpphkPZkvJRGtfHY
 
-**Michael of Ephesus volume: finished and with Michele and Julia for sign-off
-(7 Nov).** Biography, chapter check and Brill style check done. Left: anonymised
-version (names and self-citations; file properties already cleared), then submit
-both files to Giorgia Rota. Assumed submission ~14 Nov.
+**Order from 7 Nov (Sean):** 1 Aetius handbook chapter, 2 BMCR review, 3 Michael
+volume (with co-editors), 4 PPAW (waiting on Elron and Laurence).
 
-PPAW (#2), state 7 Nov: Miguel dropped (no reply). Volume re-ordered; draft
-sent to Laurence and Heike. Elron Zabatini recruited for a chapter on Hebrew
-perfume production, agreed by Laurence and Heike; abstract due ~14 Nov, chapter
-end Feb 2027. Laurence submits 'imminently', no firm date: assume end Nov.
+**Aetius handbook chapter: "due imminently".** Handbook title, editor, deadline
+and word limit are not recorded anywhere Claude can see; first step is the
+commissioning email. Line to agree with the Aetius I–II volume and paper 13.
 
-**Next action for Sean:** prepare the anonymised version of the Michael volume, 45 min.
+**BMCR review of Lefebvre (ed.), The Science of Life in Aristotle and the Early
+Peripatos (Brill 2024): overdue since Sept 2026.** First step: short apology to
+the BMCR editor with a new date.
+
+Michael volume: finished, with Michele and Julia for sign-off (7 Nov); anonymised
+version and submission to Giorgia Rota still to do. PPAW: Miguel dropped, volume
+re-ordered, Elron Zabatini added (abstract ~14 Nov, chapter end Feb 2027);
+Laurence submits, assume end Nov.
+
+**Next action for Sean:** find the Aetius chapter's commissioning email and send
+me the handbook title, editor, deadline and word limit, 15 min.
 
 ## Queue
 Order follows deadlines and promises. One item at a time.
@@ -56,3 +63,4 @@ New work lands here, not in the queue, until Sean moves it up.
 | 1.4 | 2026-11-07 21:20 CET | PPAW: Miguel dropped, volume re-ordered, Elron Zabatini added (abstract ~14 Nov, chapter end Feb); submission date tbc | Sean's update |
 | 1.5 | 2026-11-07 21:25 CET | PPAW submission assumed end Nov | Laurence: imminently, no date |
 | 1.6 | 2026-11-07 21:30 CET | Michael volume finished and with co-editors; anonymised version and submission left | Sean's update |
+| 2.0 | 2026-11-07 21:40 CET | Queue re-ordered: Aetius chapter, BMCR review, Michael, PPAW; Now rewritten | Sean's ruling, both overdue |
