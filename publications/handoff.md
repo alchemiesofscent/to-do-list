@@ -15,7 +15,7 @@ submit to Giorgia Rota (29 Oct).
 PPAW (#2), state 7 Nov: Miguel dropped (no reply). Volume re-ordered; draft
 sent to Laurence and Heike. Elron Zabatini recruited for a chapter on Hebrew
 perfume production, agreed by Laurence and Heike; abstract due ~14 Nov, chapter
-end Feb 2027. 31 Oct passed: submission date to be confirmed with Laurence.
+end Feb 2027. Laurence submits 'imminently', no firm date: assume end Nov.
 
 **Next action for Sean:** finish reviewing the biographical section on Michael, 60 min.
 
@@ -25,7 +25,7 @@ Order follows deadlines and promises. One item at a time.
 | # | Item | Venue | Deadline | Status | Blocked on |
 |---|---|---|---|---|---|
 | 1 | Michael of Ephesus edited volume (with Trompeter): own chapter on sexual difference + editing; send to Michele, then submit | Brill, Philosophia Antiqua | Thu 29 Oct 2026 (eight years overdue) | Own chapter and half of introduction done (21 Oct); biographical section to review | Review of biographical section (was due 24–25 Oct) |
-| 2 | PPAW proposal: Sean's part to Laurence | Palgrave Macmillan (with Totelin, Wilde) | was 31 Oct 2026; new date tbc | Re-ordered draft with Laurence and Heike; Elron added | Elron's abstract (~14 Nov); Laurence's submission date |
+| 2 | PPAW proposal: Sean's part to Laurence | Palgrave Macmillan (with Totelin, Wilde) | end Nov 2026 (assumed; Laurence submits) | Re-ordered draft with Laurence and Heike; Elron added | Elron's abstract (~14 Nov) |
 | 3 | Chapter on Aetius of Amida | Handbook (title?) | "Due imminently" | To finish | Agree its line with the Aetius volume and paper 13 |
 | 4 | Paper 1 (PGM VII 170–172, κρόκος = saffron) | Short piece (see plan) | — | v2 ready | Submit |
 | 5 | Paper 3: Greco-Egyptian perfumery and alchemy | Ambix | — | Not finished | One-sentence claim distinct from paper 2; title |
@@ -55,3 +55,4 @@ New work lands here, not in the queue, until Sean moves it up.
 | 1.3 | 2026-10-27 18:25 CET | Michael volume to the top (due 29 Oct), PPAW second; board link; PM app removed from parking lot (built) | Sean's ruling; board built |
 | 1.4 | 2026-10-27 19:15 CET | Tell Timai evaluated; parking-lot line points to the dossier and recommended venue | Sean asked for an evaluation and plan; stays in the parking lot behind Michael and PPAW |
 | 1.4 | 2026-11-07 21:20 CET | PPAW: Miguel dropped, volume re-ordered, Elron Zabatini added (abstract ~14 Nov, chapter end Feb); submission date tbc | Sean's update |
+| 1.5 | 2026-11-07 21:25 CET | PPAW submission assumed end Nov | Laurence: imminently, no date |
