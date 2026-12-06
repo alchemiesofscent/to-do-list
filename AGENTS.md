@@ -11,7 +11,7 @@ Ground truth, read in this order before any work:
 
 Rules:
 - Every branch/worktree you create: register it in that repo's STATUS.md first.
-- tei-maker is FROZEN pending Sean's review of PR#13. Do not touch.
+- tei-maker is retired (2026-12): removed from GitHub, replaced by edition-workbench.
 - Destructive actions (deleting branches/repos, force-push, archiving) require
   Sean's explicit confirmation in-session, even if PLAN.md implies them.
 - Session end, no exceptions: update PLAN.md checkboxes + changelog, update

@@ -66,6 +66,10 @@ Delete the row when the branch merges or dies.
 ## Branch rules (humans and agents alike)
 
 - One canonical branch (`main`). Every machine is a disposable clone.
+- Work on `main` by default, one checkout per repository per machine. A temporary
+  worktree on a short-lived branch only when two sessions write to the same
+  repository at once; remove it when that session ends (rule of 2026-12-05).
+  The multi-agent orchestrator and integrator-queue process is retired.
 - Registered at creation, merged or deleted by merge-by date.
 - Unregistered branches on the dashboard = red flag, resolved at weekly review.
 - `backup/*`, `recovery/*`, `archive/*` branches: not allowed. Git history is
